@@ -25,3 +25,16 @@ console.log(`Your Oauth2 URL: ${svAPI.auth.authorize("code", "AAAA-BBBBB-CCCCC-D
 Expected result should be: "Your Oauth2 URL: https://spookvooper.com/oauth2/authorize?response_type=code&client_id=AAAA-BBBBB-CCCCC-DDDD&redirect_uri=https://example.com/callback&scope=view&state=succeeded"
 */
 ```  
+
+## requestToken
+Gets a token that you can use for Oauth2. For any updates on how this works, check #sv-developer in the discord server. https://discord.gg/spookvooper
+
+**Parameters:**  
+* `grant_type` - The type of response you get back. Currently the one that is supported is "authorization_code"
+* `code` - The code that was returned from the authorization.
+* `redirect_uri` - Where to redirect to once authorization has been granted. Will return a "code" and "state" parameter if successful.
+* `client_id` - The client ID of your Oauth2 app. To get your client ID, go to https://spookvooper.com/oauth2.
+* `client_secret` - The client secret of your Oauth2 app. To get your client ID, go to https://spookvooper.com/oauth2. This WILL NOT get shared with anything other than the function it is in, and will not get sent anywhere other than https://spookvooper.com/. We take privacy very seriously. You must keep this safe.
+* `errToConsole` - If there is an error, send it to console, instead of returning. Defaults to false
+
+**Returns:**
