@@ -2,4 +2,4 @@
 This is a wiki detailing how to use the API libraries
 
 ## Supported Languages
-* Nod
+* Node
