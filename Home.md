@@ -5,7 +5,7 @@ This is a wiki detailing how to use the API libraries
 * Node
 
 ## Supported Routes
-* [Auth](https://github.com/bowlingballindustries/spookvooper-api/wiki/Auth)
+* Auth
 * Eco
 * Group
 * User
