@@ -14,6 +14,10 @@ Represents a group entity.
 - [sellStock](https://github.com/vexico/spookvooper-api/wiki/Group.sellStock)   
 - [cancelOffer](https://github.com/vexico/spookvooper-api/wiki/Group.cancelOffer-Method)  
 
+## Parameters
+| Name | Type | Default Value | Comment |
+| --- | --- | --- | --- |
+| SVID | string | | The group's SVID |
 ## Examples
 The following example demonstrates how to create and use this class.
 
