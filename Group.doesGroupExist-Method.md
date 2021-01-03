@@ -1,5 +1,3 @@
-# Group.doesGroupExist Method
-
 ##### Class: [Group](https://github.com/vexico/spookvooper-api/wiki/Group)
 
 Determines if a group exists.
