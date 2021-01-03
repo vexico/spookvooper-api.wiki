@@ -1,4 +1,3 @@
-# Group Class
 Represents a group entity.
 
 ## Properties
