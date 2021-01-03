@@ -7,5 +7,5 @@
   - [Stock](https://github.com/vexico/spookvooper-api/wiki/Stock-Class)
   - [Group](https://github.com/vexico/spookvooper-api/wiki/Group-Class)
   - [User](https://github.com/vexico/spookvooper-api/wiki/User-Class)
-- [Type](https://github.com/vexico/spookvooper-api/wiki/Type)
-- [Interface](https://github.com/vexico/spookvooper-api/wiki/Interface)
+- [Types](https://github.com/vexico/spookvooper-api/wiki/Types)
+- [Interfaces](https://github.com/vexico/spookvooper-api/wiki/Interfaces)
