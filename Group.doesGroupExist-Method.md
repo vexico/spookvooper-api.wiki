@@ -1,4 +1,4 @@
-##### Class: [Group](https://github.com/vexico/spookvooper-api/wiki/Group)
+##### Class: [Group](https://github.com/vexico/spookvooper-api/wiki/Group-Class)
 
 Determines if a group exists.
 
