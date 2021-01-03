@@ -1,0 +1,11 @@
+- [Home](https://github.com/vexico/spookvooper-api/wiki)
+- Classes
+  - [Auth](https://github.com/vexico/spookvooper-api/wiki/Auth)
+  - [District](https://github.com/vexico/spookvooper-api/wiki/District)
+  - [ExchangeHub](https://github.com/vexico/spookvooper-api/wiki/ExchangeHub)
+  - [TransactionHub](https://github.com/vexico/spookvooper-api/wiki/TransactionHub)
+  - [Stock](https://github.com/vexico/spookvooper-api/wiki/Stock)
+  - [Group](https://github.com/vexico/spookvooper-api/wiki/Group)
+  - [User](https://github.com/vexico/spookvooper-api/wiki/User)
+- [Type](https://github.com/vexico/spookvooper-api/wiki/Type)
+- [Interface](https://github.com/vexico/spookvooper-api/wiki/Interface)
