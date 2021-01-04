@@ -1,3 +1,4 @@
+## Table of Contents
 - [Home](https://github.com/vexico/spookvooper-api/wiki)
 - Classes
   - [Auth](https://github.com/vexico/spookvooper-api/wiki/Auth-Class)
@@ -10,3 +11,6 @@
 - Development
   - [Types](https://github.com/vexico/spookvooper-api/wiki/Types)
   - [Interfaces](https://github.com/vexico/spookvooper-api/wiki/Interfaces)
+
+## Get support
+To get support for this project, just join our [discord server](https://discord.gg/aDKCNvp4kn)
