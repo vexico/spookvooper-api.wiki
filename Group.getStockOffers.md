@@ -2,6 +2,11 @@
 
 Gets an array of all stocks offered by the group.
 
+## Parameters
+| Name | Type | Default Value | Comment |
+| --- | --- | --- | --- |
+| Ticker | string | | The stock's ticker |
+
 ## Returns
 **Arrary\<Dictionaries>**  
 An array of all stock offers from the group.
