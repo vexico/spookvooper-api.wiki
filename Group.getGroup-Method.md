@@ -3,6 +3,7 @@
 Gets all the group's data.
 
 ## Returns
+**Dictionary**  
 A dictionary containing all the group's data.
 
 ## Example
