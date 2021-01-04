@@ -3,6 +3,7 @@
 Determines if a group exists.
 
 ## Returns
+**Boolean**  
 A boolean determining whether the group exists.
 
 ## Example
