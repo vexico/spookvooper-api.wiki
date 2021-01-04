@@ -1,9 +1,10 @@
 ##### Class: [Group](https://github.com/vexico/spookvooper-api/wiki/Group-Class)
 
-Gets a list of the SVIDs of the users in a group.
+Gets an array of the SVIDs of the users in a group.
 
 ## Returns
-A list of the group's members' SVIDs.
+**Array**  
+An array of the group's members' SVIDs.
 
 ## Example
 ```js
