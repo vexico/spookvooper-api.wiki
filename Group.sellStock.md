@@ -17,5 +17,5 @@ A string determining whether the transaction succeeded or failed.
 ## Example
 ```js
 const group = new Group('g-afe31e8b-c53a-41c8-94db-69fb9c15118a')
-group.buyStock('VC', 1, 5, exampleEntity)
+group.sellStock('VC', 1, 10, exampleEntity)
 ```
