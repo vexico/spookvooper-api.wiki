@@ -16,8 +16,8 @@ Sends credits to a user.
 | The \'to\' parameter must be a string or an object! | The 'to' parameter is neither a string nor an object
 
 ## Returns
-**String**  
-A string determining whether the transaction succeeded or failed.
+**Object**  
+It returns a [ReturnedTransaction](https://github.com/vexico/spookvooper-api/wiki/Interface.ReturnedTransaction)
 
 ## Example
 ```js
