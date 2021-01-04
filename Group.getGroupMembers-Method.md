@@ -3,7 +3,7 @@
 Gets an array of the SVIDs of the users in a group.
 
 ## Returns
-**Array**  
+**Array\<String>**  
 An array of the group's members' SVIDs.
 
 ## Example
