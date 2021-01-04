@@ -14,6 +14,7 @@ Determines if a user has a permission in a group.
 | The \'user\' parameter must be a string or an object! | The 'user' parameter is neither a string nor an object
 
 ## Returns
+**Boolean**  
 A boolean determining whether the user has the permission.
 
 ## Example
