@@ -25,5 +25,5 @@ const group = new Group('g-afe31e8b-c53a-41c8-94db-69fb9c15118a')
 
 Console.log(group.doesGroupExist()) // true
 
-console.log(group.svid) // 'g-afe31e8b-c53a-41c8-94db-69fb9c15118a'
+Console.log(group.svid) // 'g-afe31e8b-c53a-41c8-94db-69fb9c15118a'
 ```
