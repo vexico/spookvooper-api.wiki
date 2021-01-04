@@ -25,8 +25,8 @@ Represents a user entity.
 ## Example
 ```js
 import { User } from '@vexico/spookvooperapi'
-const user = new User('u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf')
+const user = new User({ svid: 'u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf' })
 
-Console.log(user.getUsername) // 'brendanlane'
-Console.log(user.svid) // 'u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf'
+console.log(user.getUsername()) // 'brendanlane'
+console.log(user.svid) // 'u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf'
 ```
