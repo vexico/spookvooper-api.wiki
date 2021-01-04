@@ -16,10 +16,11 @@ Sends credits to a user.
 | The \'to\' parameter must be a string or an object! | The 'to' parameter is neither a string nor an object
 
 ## Returns
+**String**  
 A string determining whether the transaction succeeded or failed.
 
 ## Example
 ```js
 const group = new Group('g-afe31e8b-c53a-41c8-94db-69fb9c15118a')
-group.sendCredits(69, "u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf", "pog moment", "example")
+group.sendCredits(69, 'u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf', 'pog moment', 'example')
 ```
