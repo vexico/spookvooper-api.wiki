@@ -17,7 +17,8 @@ Represents a group entity.
 | Name | Type | Default Value | Comment |
 | --- | --- | --- | --- |
 | SVID | string | | The group's SVID |
-## Examples
+
+## Example
 The following example demonstrates how to create and use this class.
 
 ```js
