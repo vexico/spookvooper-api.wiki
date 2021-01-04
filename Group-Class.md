@@ -6,11 +6,11 @@ Represents a group entity.
 - [sendCredits](https://github.com/vexico/spookvooper-api/wiki/Group.sendCredits-Method)  
 - [doesGroupExist](https://github.com/vexico/spookvooper-api/wiki/Group.doesGroupExist-Method)  
 - [getGroupMembers](https://github.com/vexico/spookvooper-api/wiki/Group.getGroupMembers-Method)  
-- [hasGroupPermission](https://github.com/vexico/spookvooper-api/wiki/Group.hasGroupPermission)   
+- [hasGroupPermission](https://github.com/vexico/spookvooper-api/wiki/Group.hasGroupPermission-Method)   
 - [svid](https://github.com/vexico/spookvooper-api/wiki/Group.svid-Property)  
-- [getStockOffers](https://github.com/vexico/spookvooper-api/wiki/Group.getStockOffers)   
+- [getStockOffers](https://github.com/vexico/spookvooper-api/wiki/Group.getStockOffers-Method)   
 - [buyStock](https://github.com/vexico/spookvooper-api/wiki/Group.buyStock-Method)  
-- [sellStock](https://github.com/vexico/spookvooper-api/wiki/Group.sellStock)   
+- [sellStock](https://github.com/vexico/spookvooper-api/wiki/Group.sellStock-Method)   
 - [cancelOffer](https://github.com/vexico/spookvooper-api/wiki/Group.cancelOffer-Method)  
 
 ## Parameters
