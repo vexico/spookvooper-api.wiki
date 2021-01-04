@@ -1,4 +1,5 @@
 ## Table of Contents
+We highly recommend closing the Pages tab.
 - [Home](https://github.com/vexico/spookvooper-api/wiki)
 - Classes
   - [Auth](https://github.com/vexico/spookvooper-api/wiki/Auth-Class)
