@@ -7,7 +7,7 @@ Represents a group entity.
 - [doesGroupExist](https://github.com/vexico/spookvooper-api/wiki/Group.doesGroupExist-Method)  
 - [getGroupMembers](https://github.com/vexico/spookvooper-api/wiki/Group.getGroupMembers-Method)  
 - [hasGroupPermission](https://github.com/vexico/spookvooper-api/wiki/Group.hasGroupPermission)   
-- [svid](https://github.com/vexico/spookvooper-api/wiki/Group.svid)  
+- [svid](https://github.com/vexico/spookvooper-api/wiki/Group.svid-Property)  
 - [getStockOffers](https://github.com/vexico/spookvooper-api/wiki/Group.getStockOffers)   
 - [buyStock](https://github.com/vexico/spookvooper-api/wiki/Group.buyStock-Method)  
 - [sellStock](https://github.com/vexico/spookvooper-api/wiki/Group.sellStock)   
