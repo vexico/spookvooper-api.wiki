@@ -6,7 +6,7 @@ Determines if a user has a permission in a group.
 | Name | Type | Default Value | Comment |
 | --- | --- | --- | --- |
 | User | [GroupMember](https://github.com/vexico/spookvooper-api/wiki/Type.GroupMember) |
-| Permission | string |
+| Permission | string | | The permission's name |
 
 ## Errors
 | Error Message | Thrown when
