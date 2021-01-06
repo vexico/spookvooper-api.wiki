@@ -16,5 +16,5 @@ A string determining whether the transaction succeeded or failed.
 ## Example
 ```js
 const user= new User('u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf')
-user.buyStock('VC', 1, 5, exampleEntity)
+user.buyStock('VC', 1, 5)
 ```
