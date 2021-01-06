@@ -5,10 +5,10 @@ We highly recommend closing the Pages tab.
 - Classes
   - [Auth](https://github.com/vexico/spookvooper-api/wiki/Auth-Class)
   - [District](https://github.com/vexico/spookvooper-api/wiki/District-Class)
-  - [ExchangeHub](https://github.com/vexico/spookvooper-api/wiki/ExchangeHub-Class)
+  - [Exchange Hub](https://github.com/vexico/spookvooper-api/wiki/ExchangeHub-Class)
   - [Group](https://github.com/vexico/spookvooper-api/wiki/Group-Class)
   - [Stock](https://github.com/vexico/spookvooper-api/wiki/Stock-Class)
-  - [TransactionHub](https://github.com/vexico/spookvooper-api/wiki/TransactionHub-Class)
+  - [Transaction Hub](https://github.com/vexico/spookvooper-api/wiki/TransactionHub-Class)
   - [User](https://github.com/vexico/spookvooper-api/wiki/User-Class)
 - Development
   - [Interfaces](https://github.com/vexico/spookvooper-api/wiki/Interfaces)
