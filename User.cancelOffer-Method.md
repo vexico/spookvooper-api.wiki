@@ -13,6 +13,6 @@ A string determining whether the stock was successfully cancelled or not.
 
 ## Example
 ```js
-const user= new User('u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf')
+const user = new User('u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf')
 user.cancelOrder(42069)
 ```
