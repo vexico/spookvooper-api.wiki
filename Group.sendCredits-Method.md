@@ -22,5 +22,5 @@ It returns a [ReturnedTransaction](https://github.com/vexico/spookvooper-api/wik
 ## Example
 ```js
 const group = new Group('g-afe31e8b-c53a-41c8-94db-69fb9c15118a')
-group.sendCredits(69, 'u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf', 'nice number', 'exampleAuth')
+group.sendCredits(69, 'u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf', 'nice number', 'exampleEntity')
 ```
