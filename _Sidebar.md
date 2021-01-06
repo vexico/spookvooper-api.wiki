@@ -6,13 +6,13 @@ We highly recommend closing the Pages tab.
   - [Auth](https://github.com/vexico/spookvooper-api/wiki/Auth-Class)
   - [District](https://github.com/vexico/spookvooper-api/wiki/District-Class)
   - [ExchangeHub](https://github.com/vexico/spookvooper-api/wiki/ExchangeHub-Class)
-  - [TransactionHub](https://github.com/vexico/spookvooper-api/wiki/TransactionHub-Class)
-  - [Stock](https://github.com/vexico/spookvooper-api/wiki/Stock-Class)
   - [Group](https://github.com/vexico/spookvooper-api/wiki/Group-Class)
+  - [Stock](https://github.com/vexico/spookvooper-api/wiki/Stock-Class)
+  - [TransactionHub](https://github.com/vexico/spookvooper-api/wiki/TransactionHub-Class)
   - [User](https://github.com/vexico/spookvooper-api/wiki/User-Class)
 - Development
-  - [Types](https://github.com/vexico/spookvooper-api/wiki/Types)
   - [Interfaces](https://github.com/vexico/spookvooper-api/wiki/Interfaces)
+  - [Types](https://github.com/vexico/spookvooper-api/wiki/Types)
 
 ## Get support
 To get support for this project, just join our [discord server](https://discord.gg/aDKCNvp4kn)
