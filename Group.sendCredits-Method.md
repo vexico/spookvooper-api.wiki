@@ -17,7 +17,7 @@ Sends credits to a user.
 
 ## Returns
 **Object**  
-It returns a [ReturnedTransaction](https://github.com/vexico/spookvooper-api/wiki/Interface.ReturnedTransaction)
+It returns a [ReturnedTransaction](https://github.com/vexico/spookvooper-api/wiki/Interface.ReturnedTransaction).
 
 ## Example
 ```js
