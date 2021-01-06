@@ -1,13 +1,13 @@
 ##### Class: [User](https://github.com/vexico/spookvooper-api/wiki/User-Class)
 
-Determines if a user exists.
+Gets the balance of the user.
 
 ## Returns
-**Boolean**  
-A boolean determining whether the user exists.
+**Number**  
+The amount of credits the user has.
 
 ## Example
 ```js
 const user= new User('u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf')
-console.log(user.doesUserExist()) // true
+user.balance()
 ```
