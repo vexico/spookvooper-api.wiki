@@ -1,6 +1,6 @@
-##### Class: [Group](https://github.com/vexico/spookvooper-api/wiki/Group-Class)
+##### Class: [User](https://github.com/vexico/spookvooper-api/wiki/User-Class)
 
-Sells a stock from the group's account.
+Sells a stock from the user's account.
 
 ## Parameters
 | Name | Type | Default Value | Comment |
