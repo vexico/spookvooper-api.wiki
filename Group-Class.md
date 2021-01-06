@@ -5,6 +5,9 @@ Represents a group entity.
 | --- | --- | --- | --- |
 | SVID | string | | The group's SVID |
 
+## Properties
+- [svid](https://github.com/vexico/spookvooper-api/wiki/Group.svid-Property) 
+
 ## Methods
 - [buyStock](https://github.com/vexico/spookvooper-api/wiki/Group.buyStock-Method)  
 - [cancelOffer](https://github.com/vexico/spookvooper-api/wiki/Group.cancelOffer-Method)  
@@ -14,10 +17,7 @@ Represents a group entity.
 - [hasGroupPermission](https://github.com/vexico/spookvooper-api/wiki/Group.hasGroupPermission-Method)   
 - [getStockOffers](https://github.com/vexico/spookvooper-api/wiki/Group.getStockOffers-Method)   
 - [sellStock](https://github.com/vexico/spookvooper-api/wiki/Group.sellStock-Method)   
-- [sendCredits](https://github.com/vexico/spookvooper-api/wiki/Group.sendCredits-Method)  
-
-## Properties
-- [svid](https://github.com/vexico/spookvooper-api/wiki/Group.svid-Property)  
+- [sendCredits](https://github.com/vexico/spookvooper-api/wiki/Group.sendCredits-Method)   
 
 ## Example
 ```js
