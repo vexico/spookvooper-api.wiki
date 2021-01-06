@@ -1,6 +1,6 @@
 ##### Class: [Group](https://github.com/vexico/spookvooper-api/wiki/Group-Class)
 
-Sends credits to a user.
+Sends credits to an entity.
 
 ## Parameters
 | Name | Type | Default Value | Comment |
