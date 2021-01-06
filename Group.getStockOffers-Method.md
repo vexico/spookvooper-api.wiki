@@ -13,6 +13,6 @@ An array of all stock offers from the group.
 
 ## Example
 ```js
-const group = new Group('g-afe31e8b-c53a-41c8-94db-69fb9c15118a')
-group.getStockOffers('VC') // returns https://api.spookvooper.com/eco/getUserStockOffers?ticker=vc&svid=g-afe31e8b-c53a-41c8-94db-69fb9c15118a
+const user = new User('u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf')
+user.getStockOffers('VC') // returns https://api.spookvooper.com/eco/getUserStockOffers?ticker=vc&svid=u-02c977bb-0a6c-4eb2-bfca-5e9101025aaf
 ```
