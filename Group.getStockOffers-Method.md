@@ -8,7 +8,7 @@ Gets an array of all stocks offered by the group.
 | Ticker | string | | The stock's ticker |
 
 ## Returns
-**Arrary\<Dictionaries>**  
+**Arrary\<Dictionary>**  
 An array of all stock offers from the group.
 
 ## Example
