@@ -3,20 +3,20 @@ Represents a user entity.
 ## Methods
 - [buyStock](https://github.com/vexico/spookvooper-api/wiki/User.buyStock-Method)  
 - [cancelOffer](https://github.com/vexico/spookvooper-api/wiki/User.cancelOffer-Method)  
-- [getBalance](https://github.com/vexico/spookvooper-api/wiki/User.doesGroupExist-Method)  
-- [getDaysSinceLastMove](https://github.com/vexico/spookvooper-api/wiki/User.svid)  
-- [getDiscordRoles](https://github.com/vexico/spookvooper-api/wiki/User.hasGroupPermission)   
-- [getStockOffers](https://github.com/vexico/spookvooper-api/wiki/User.getStockOffers)   
-- [getUser](https://github.com/vexico/spookvooper-api/wiki/User.getGroup-Method)  
-- [getUsername](https://github.com/vexico/spookvooper-api/wiki/User.sendCredits-Method)  
-- [hasDiscordRole](https://github.com/vexico/spookvooper-api/wiki/User.getGroupMembers-Method)  
-- [hasFossPp](https://github.com/vexico/spookvooper-api/wiki/User.cancelOffer-Method)  
-- [sellStock](https://github.com/vexico/spookvooper-api/wiki/User.sellStock) 
-- [sendCredits](https://github.com/vexico/spookvooper-api/wiki/User.getStockOffers)
+- [getBalance](https://github.com/vexico/spookvooper-api/wiki/User.getBalance-Method)  
+- [getDaysSinceLastMove](https://github.com/vexico/spookvooper-api/wiki/User.getDaysSinceLastMove-Method)  
+- [getDiscordRoles](https://github.com/vexico/spookvooper-api/wiki/User.getDiscordRoles-Method)   
+- [getStockOffers](https://github.com/vexico/spookvooper-api/wiki/User.getStockOffers-Method)   
+- [getUser](https://github.com/vexico/spookvooper-api/wiki/User.getUser-Method)  
+- [getUsername](https://github.com/vexico/spookvooper-api/wiki/User.sendUsername-Method)  
+- [hasDiscordRole](https://github.com/vexico/spookvooper-api/wiki/User.hasDiscordRole-Method)  
+- [hasFossPp](https://github.com/vexico/spookvooper-api/wiki/User.hasFossPp-Method)  
+- [sellStock](https://github.com/vexico/spookvooper-api/wiki/User.sellStock-Method) 
+- [sendCredits](https://github.com/vexico/spookvooper-api/wiki/User.sendCredits-Method)
 
 ## Properties
-- [apikey](https://github.com/vexico/spookvooper-api/wiki/User.cancelOffer-Property)  
-- [svid](https://github.com/vexico/spookvooper-api/wiki/User.cancelOffer-Property)  
+- [apikey](https://github.com/vexico/spookvooper-api/wiki/User.apikey-Property)  
+- [svid](https://github.com/vexico/spookvooper-api/wiki/User.svid-Property)  
 
 ## Parameters
 | Name | Type | Default Value | Comment |
