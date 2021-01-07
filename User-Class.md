@@ -1,5 +1,14 @@
 Represents a user entity.
 
+## Parameters
+| Name | Type | Default Value | Comment |
+| --- | --- | --- | --- |
+| Config | [ConfigUser](https://github.com/vexico/spookvooper-api/wiki/Interface.ConfigUser) |
+
+## Properties
+- [apikey](https://github.com/vexico/spookvooper-api/wiki/User.apikey-Property)  
+- [svid](https://github.com/vexico/spookvooper-api/wiki/User.svid-Property)  
+
 ## Methods
 - [buyStock](https://github.com/vexico/spookvooper-api/wiki/User.buyStock-Method)  
 - [cancelOffer](https://github.com/vexico/spookvooper-api/wiki/User.cancelOffer-Method)  
@@ -13,15 +22,6 @@ Represents a user entity.
 - [hasFossPp](https://github.com/vexico/spookvooper-api/wiki/User.hasFossPp-Method)  
 - [sellStock](https://github.com/vexico/spookvooper-api/wiki/User.sellStock-Method) 
 - [sendCredits](https://github.com/vexico/spookvooper-api/wiki/User.sendCredits-Method)
-
-## Properties
-- [apikey](https://github.com/vexico/spookvooper-api/wiki/User.apikey-Property)  
-- [svid](https://github.com/vexico/spookvooper-api/wiki/User.svid-Property)  
-
-## Parameters
-| Name | Type | Default Value | Comment |
-| --- | --- | --- | --- |
-| Config | [ConfigUser](https://github.com/vexico/spookvooper-api/wiki/Interface.ConfigUser) |
 
 ## Example
 ```js
